@@ -1,0 +1,6253 @@
+{
+  "version": 1,
+  "schools": {
+    "hokudai.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "北海道大学",
+        "en_US": null
+      }
+    },
+    "hokkyodai.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "北海道教育大学",
+        "en_US": null
+      }
+    },
+    "muroran-it.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "室蘭工業大学",
+        "en_US": null
+      }
+    },
+    "otaru-uc.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "小樽商科大学",
+        "en_US": null
+      }
+    },
+    "obihiro.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "帯広畜産大学",
+        "en_US": null
+      }
+    },
+    "asahikawa-med.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "旭川医科大学",
+        "en_US": null
+      }
+    },
+    "kitami-it.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "北見工業大学",
+        "en_US": null
+      }
+    },
+    "hirosaki-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "弘前大学",
+        "en_US": null
+      }
+    },
+    "iwate-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "岩手大学",
+        "en_US": null
+      }
+    },
+    "tohoku.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "東北大学",
+        "en_US": null
+      }
+    },
+    "miyakyo-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "宮城教育大学",
+        "en_US": null
+      }
+    },
+    "akita-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "秋田大学",
+        "en_US": null
+      }
+    },
+    "yamagata-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "山形大学",
+        "en_US": null
+      }
+    },
+    "fukushima-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "福島大学",
+        "en_US": null
+      }
+    },
+    "ibaraki.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "茨城大学",
+        "en_US": null
+      }
+    },
+    "tsukuba.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "筑波大学",
+        "en_US": null
+      }
+    },
+    "tsukuba-tech.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "筑波技術大学",
+        "en_US": null
+      }
+    },
+    "utsunomiya-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "宇都宮大学",
+        "en_US": null
+      }
+    },
+    "gunma-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "群馬大学",
+        "en_US": null
+      }
+    },
+    "saitama-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "埼玉大学",
+        "en_US": null
+      }
+    },
+    "chiba-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "千葉大学",
+        "en_US": null
+      }
+    },
+    "u-tokyo.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京大学",
+        "en_US": null
+      }
+    },
+    "tmd.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京医科歯科大学",
+        "en_US": null
+      }
+    },
+    "tufs.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京外国語大学",
+        "en_US": null
+      }
+    },
+    "u-gakugei.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京学芸大学",
+        "en_US": null
+      }
+    },
+    "tuat.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京農工大学",
+        "en_US": null
+      }
+    },
+    "geidai.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京芸術大学",
+        "en_US": null
+      }
+    },
+    "titech.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京工業大学",
+        "en_US": null
+      }
+    },
+    "kaiyodai.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京海洋大学",
+        "en_US": null
+      }
+    },
+    "ocha.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "お茶の水女子大学",
+        "en_US": null
+      }
+    },
+    "uec.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "電気通信大学",
+        "en_US": null
+      }
+    },
+    "hit-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "一橋大学",
+        "en_US": null
+      }
+    },
+    "ynu.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "横浜国立大学",
+        "en_US": null
+      }
+    },
+    "niigata-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "新潟大学",
+        "en_US": null
+      }
+    },
+    "nagaokaut.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "長岡技術科学大学",
+        "en_US": null
+      }
+    },
+    "juen.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "上越教育大学",
+        "en_US": null
+      }
+    },
+    "yamanashi.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "山梨大学",
+        "en_US": null
+      }
+    },
+    "shinshu-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "信州大学",
+        "en_US": null
+      }
+    },
+    "grips.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "政策研究大学院大学",
+        "en_US": null
+      }
+    },
+    "soken.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "総合研究大学院大学",
+        "en_US": null
+      }
+    },
+    "u-toyama.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "富山大学",
+        "en_US": null
+      }
+    },
+    "kanazawa-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "金沢大学",
+        "en_US": null
+      }
+    },
+    "u-fukui.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "福井大学",
+        "en_US": null
+      }
+    },
+    "gifu-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "岐阜大学",
+        "en_US": null
+      }
+    },
+    "shizuoka.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "静岡大学",
+        "en_US": null
+      }
+    },
+    "hama-med.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "浜松医科大学",
+        "en_US": null
+      }
+    },
+    "nagoya-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "名古屋大学",
+        "en_US": null
+      }
+    },
+    "aichi-edu.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "愛知教育大学",
+        "en_US": null
+      }
+    },
+    "nitech.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "名古屋工業大学",
+        "en_US": null
+      }
+    },
+    "tut.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "豊橋技術科学大学",
+        "en_US": null
+      }
+    },
+    "mie-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "三重大学",
+        "en_US": null
+      }
+    },
+    "shiga-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "滋賀大学",
+        "en_US": null
+      }
+    },
+    "shiga-med.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "滋賀医科大学",
+        "en_US": null
+      }
+    },
+    "kyoto-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "京都大学",
+        "en_US": null
+      }
+    },
+    "kyokyo-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "京都教育大学",
+        "en_US": null
+      }
+    },
+    "kit.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "京都工芸繊維大学",
+        "en_US": null
+      }
+    },
+    "osaka-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "大阪大学",
+        "en_US": null
+      }
+    },
+    "osaka-kyoiku.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "大阪教育大学",
+        "en_US": null
+      }
+    },
+    "hyogo-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "兵庫教育大学",
+        "en_US": null
+      }
+    },
+    "kobe-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "神戸大学",
+        "en_US": null
+      }
+    },
+    "nara-edu.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "奈良教育大学",
+        "en_US": null
+      }
+    },
+    "nara-wu.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "奈良女子大学",
+        "en_US": null
+      }
+    },
+    "wakayama-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "和歌山大学",
+        "en_US": null
+      }
+    },
+    "jaist.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "北陸先端科学技術大学院大学",
+        "en_US": null
+      }
+    },
+    "naist.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "奈良先端科学技術大学院大学",
+        "en_US": null
+      }
+    },
+    "tottori-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "鳥取大学",
+        "en_US": null
+      }
+    },
+    "shimane-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "島根大学",
+        "en_US": null
+      }
+    },
+    "okayama-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "岡山大学",
+        "en_US": null
+      }
+    },
+    "hiroshima-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "広島大学",
+        "en_US": null
+      }
+    },
+    "yamaguchi-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "山口大学",
+        "en_US": null
+      }
+    },
+    "tokushima-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "徳島大学",
+        "en_US": null
+      }
+    },
+    "naruto-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "鳴門教育大学",
+        "en_US": null
+      }
+    },
+    "kagawa-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "香川大学",
+        "en_US": null
+      }
+    },
+    "ehime-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "愛媛大学",
+        "en_US": null
+      }
+    },
+    "kochi-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "高知大学",
+        "en_US": null
+      }
+    },
+    "fukuoka-edu.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "福岡教育大学",
+        "en_US": null
+      }
+    },
+    "kyushu-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "九州大学",
+        "en_US": null
+      }
+    },
+    "kyutech.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "九州工業大学",
+        "en_US": null
+      }
+    },
+    "saga-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "佐賀大学",
+        "en_US": null
+      }
+    },
+    "nagasaki-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "長崎大学",
+        "en_US": null
+      }
+    },
+    "kumamoto-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "熊本大学",
+        "en_US": null
+      }
+    },
+    "oita-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "大分大学",
+        "en_US": null
+      }
+    },
+    "miyazaki-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "宮崎大学",
+        "en_US": null
+      }
+    },
+    "kagoshima-u.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "鹿児島大学",
+        "en_US": null
+      }
+    },
+    "nifs-k.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "鹿屋体育大学",
+        "en_US": null
+      }
+    },
+    "u-ryukyu.ac.jp": {
+      "type": "national",
+      "category": "university",
+      "name": {
+        "ja_JP": "琉球大学",
+        "en_US": null
+      }
+    },
+    "kushiro-pu.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "釧路公立大学",
+        "en_US": null
+      }
+    },
+    "fun.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "公立はこだて未来大学",
+        "en_US": null
+      }
+    },
+    "scu.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "札幌市立大学",
+        "en_US": null
+      }
+    },
+    "nayoro.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "名寄市立大学",
+        "en_US": null
+      }
+    },
+    "web.sapmed.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "札幌医科大学",
+        "en_US": null
+      }
+    },
+    "auhw.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "青森県立保健大学",
+        "en_US": null
+      }
+    },
+    "nebuta.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "青森公立大学",
+        "en_US": null
+      }
+    },
+    "iwate-pu.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "岩手県立大学",
+        "en_US": null
+      }
+    },
+    "myu.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "宮城大学",
+        "en_US": null
+      }
+    },
+    "akita-pu.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "秋田県立大学",
+        "en_US": null
+      }
+    },
+    "aiu.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "国際教養大学",
+        "en_US": null
+      }
+    },
+    "akibi.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "秋田公立美術大学",
+        "en_US": null
+      }
+    },
+    "yachts.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "山形県立保健医療大学",
+        "en_US": null
+      }
+    },
+    "u.yone.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "山形県立米沢栄養大学",
+        "en_US": null
+      }
+    },
+    "u-aizu.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "会津大学",
+        "en_US": null
+      }
+    },
+    "fmu.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "福島県立医科大学",
+        "en_US": null
+      }
+    },
+    "ipu.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "茨城県立医療大学",
+        "en_US": null
+      }
+    },
+    "gchs.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "群馬県立県民健康科学大学",
+        "en_US": null
+      }
+    },
+    "gpwu.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "群馬県立女子大学",
+        "en_US": null
+      }
+    },
+    "tcue.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "高崎経済大学",
+        "en_US": null
+      }
+    },
+    "maebashi-it.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "前橋工科大学",
+        "en_US": null
+      }
+    },
+    "pref.chiba.lg.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "千葉県立保健医療大学",
+        "en_US": null
+      }
+    },
+    "spu.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "埼玉県立大学",
+        "en_US": null
+      }
+    },
+    "tmu.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "首都大学東京",
+        "en_US": null
+      }
+    },
+    "aiit.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "産業技術大学院大学",
+        "en_US": null
+      }
+    },
+    "kuhs.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "神奈川県立保健福祉大学",
+        "en_US": null
+      }
+    },
+    "yokohama-cu.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "横浜市立大学",
+        "en_US": null
+      }
+    },
+    "niigata-cn.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "新潟県立看護大学",
+        "en_US": null
+      }
+    },
+    "unii.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "新潟県立大学",
+        "en_US": null
+      }
+    },
+    "nagaoka-id.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "長岡造形大学",
+        "en_US": null
+      }
+    },
+    "tsuru.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "都留文科大学",
+        "en_US": null
+      }
+    },
+    "yamanashi-ken.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "山梨県立大学",
+        "en_US": null
+      }
+    },
+    "nagano-nurs.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "長野県看護大学",
+        "en_US": null
+      }
+    },
+    "pu-toyama.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "富山県立大学",
+        "en_US": null
+      }
+    },
+    "ishikawa-pu.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "石川県立大学",
+        "en_US": null
+      }
+    },
+    "ishikawa-nu.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "石川県立看護大学",
+        "en_US": null
+      }
+    },
+    "kanazawa-bidai.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "金沢美術工芸大学",
+        "en_US": null
+      }
+    },
+    "fpu.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "福井県立大学",
+        "en_US": null
+      }
+    },
+    "tsuruga-nu.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "敦賀市立看護大学",
+        "en_US": null
+      }
+    },
+    "gifu-cn.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "岐阜県立看護大学",
+        "en_US": null
+      }
+    },
+    "gifu-pu.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "岐阜薬科大学",
+        "en_US": null
+      }
+    },
+    "iamas.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "情報科学芸術大学院大学",
+        "en_US": null
+      }
+    },
+    "u-shizuoka-ken.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "静岡県立大学",
+        "en_US": null
+      }
+    },
+    "suac.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "静岡文化芸術大学",
+        "en_US": null
+      }
+    },
+    "aichi-pu.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "愛知県立大学",
+        "en_US": null
+      }
+    },
+    "aichi-fam-u.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "愛知県立芸術大学",
+        "en_US": null
+      }
+    },
+    "nagoya-cu.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "名古屋市立大学",
+        "en_US": null
+      }
+    },
+    "mcn.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "三重県立看護大学",
+        "en_US": null
+      }
+    },
+    "usp.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "滋賀県立大学",
+        "en_US": null
+      }
+    },
+    "kcua.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "京都市立芸術大学",
+        "en_US": null
+      }
+    },
+    "kpu.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "京都府立大学",
+        "en_US": null
+      }
+    },
+    "kpu-m.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "京都府立医科大学",
+        "en_US": null
+      }
+    },
+    "fukuchiyama.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "福知山公立大学",
+        "en_US": null
+      }
+    },
+    "osakafu-u.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "大阪府立大学",
+        "en_US": null
+      }
+    },
+    "osaka-cu.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "大阪市立大学",
+        "en_US": null
+      }
+    },
+    "kobe-ccn.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "神戸市看護大学",
+        "en_US": null
+      }
+    },
+    "kobe-cufs.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "神戸市外国語大学",
+        "en_US": null
+      }
+    },
+    "u-hyogo.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "兵庫県立大学",
+        "en_US": null
+      }
+    },
+    "naramed-u.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "奈良県立医科大学",
+        "en_US": null
+      }
+    },
+    "narapu.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "奈良県立大学",
+        "en_US": null
+      }
+    },
+    "wakayama-med.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "和歌山県立医科大学",
+        "en_US": null
+      }
+    },
+    "kankyo-u.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "公立鳥取環境大学",
+        "en_US": null
+      }
+    },
+    "u-shimane.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "島根県立大学",
+        "en_US": null
+      }
+    },
+    "oka-pu.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "岡山県立大学",
+        "en_US": null
+      }
+    },
+    "niimi-c.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "新見公立大学",
+        "en_US": null
+      }
+    },
+    "onomichi-u.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "尾道市立大学",
+        "en_US": null
+      }
+    },
+    "pu-hiroshima.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "県立広島大学",
+        "en_US": null
+      }
+    },
+    "hiroshima-cu.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "広島市立大学",
+        "en_US": null
+      }
+    },
+    "fcu.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "福山市立大学",
+        "en_US": null
+      }
+    },
+    "shimonoseki-cu.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "下関市立大学",
+        "en_US": null
+      }
+    },
+    "yamaguchi-pu.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "山口県立大学",
+        "en_US": null
+      }
+    },
+    "tusy.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "山陽小野田市立山口東京理科大学",
+        "en_US": null
+      }
+    },
+    "pref.kagawa.jpkagawa-puhs.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "香川県立保健医療大学",
+        "en_US": null
+      }
+    },
+    "epu.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "愛媛県立医療技術大学",
+        "en_US": null
+      }
+    },
+    "u-kochi.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "高知県立大学",
+        "en_US": null
+      }
+    },
+    "kochi-tech.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "高知工科大学",
+        "en_US": null
+      }
+    },
+    "kitakyu-u.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "北九州市立大学",
+        "en_US": null
+      }
+    },
+    "kyu-dent.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "九州歯科大学",
+        "en_US": null
+      }
+    },
+    "fukuoka-pu.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "福岡県立大学",
+        "en_US": null
+      }
+    },
+    "fwu.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "福岡女子大学",
+        "en_US": null
+      }
+    },
+    "sun.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "長崎県立大学",
+        "en_US": null
+      }
+    },
+    "pu-kumamoto.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "熊本県立大学",
+        "en_US": null
+      }
+    },
+    "oita-nhs.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "大分県立看護科学大学",
+        "en_US": null
+      }
+    },
+    "miyazaki-mu.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "宮崎公立大学",
+        "en_US": null
+      }
+    },
+    "mpu.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "宮崎県立看護大学",
+        "en_US": null
+      }
+    },
+    "okigei.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "沖縄県立芸術大学",
+        "en_US": null
+      }
+    },
+    "okinawa-nurs.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "沖縄県立看護大学",
+        "en_US": null
+      }
+    },
+    "meio-u.ac.jp": {
+      "type": "public",
+      "category": "university",
+      "name": {
+        "ja_JP": "名桜大学",
+        "en_US": null
+      }
+    },
+    "asahikawa-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "旭川大学",
+        "en_US": null
+      }
+    },
+    "sapporo-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "札幌大学",
+        "en_US": null
+      }
+    },
+    "sapporo-otani.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "札幌大谷大学",
+        "en_US": null
+      }
+    },
+    "sgu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "札幌学院大学",
+        "en_US": null
+      }
+    },
+    "siu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "札幌国際大学",
+        "en_US": null
+      }
+    },
+    "sapporo-hokeniryou-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "札幌保健医療大学",
+        "en_US": null
+      }
+    },
+    "chitose.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "千歳科学技術大学",
+        "en_US": null
+      }
+    },
+    "tenshi.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "天使大学",
+        "en_US": null
+      }
+    },
+    "dohto.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "道都大学",
+        "en_US": null
+      }
+    },
+    "t-komazawa.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "苫小牧駒澤大学",
+        "en_US": null
+      }
+    },
+    "nihoniryo-c.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "日本医療大学",
+        "en_US": null
+      }
+    },
+    "rchokkaido-cn.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "日本赤十字北海道看護大学",
+        "en_US": null
+      }
+    },
+    "hakodate-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "函館大学",
+        "en_US": null
+      }
+    },
+    "fujijoshi.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "藤女子大学",
+        "en_US": null
+      }
+    },
+    "hokusho-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "北翔大学",
+        "en_US": null
+      }
+    },
+    "hokusei.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "北星学園大学",
+        "en_US": null
+      }
+    },
+    "hgu.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "北海学園大学",
+        "en_US": null
+      }
+    },
+    "hokkai.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "北海商科大学",
+        "en_US": null
+      }
+    },
+    "hoku-iryo-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "北海道医療大学",
+        "en_US": null
+      }
+    },
+    "hit.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "北海道科学大学",
+        "en_US": null
+      }
+    },
+    "do-johodai.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "北海道情報大学",
+        "en_US": null
+      }
+    },
+    "do-bunkyodai.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "北海道文教大学",
+        "en_US": null
+      }
+    },
+    "hokuyakudai.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "北海道薬科大学",
+        "en_US": null
+      }
+    },
+    "rakuno.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "酪農学園大学",
+        "en_US": null
+      }
+    },
+    "wakhok.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "稚内北星学園大学",
+        "en_US": null
+      }
+    },
+    "aomori-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "青森大学",
+        "en_US": null
+      }
+    },
+    "aomoricgu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "青森中央学院大学",
+        "en_US": null
+      }
+    },
+    "tojo.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東北女子大学",
+        "en_US": null
+      }
+    },
+    "hachinohe-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "八戸学院大学",
+        "en_US": null
+      }
+    },
+    "hi-tech.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "八戸工業大学",
+        "en_US": null
+      }
+    },
+    "hirosakiuhw.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "弘前医療福祉大学",
+        "en_US": null
+      }
+    },
+    "hirogaku-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "弘前学院大学",
+        "en_US": null
+      }
+    },
+    "iwate-med.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "岩手医科大学",
+        "en_US": null
+      }
+    },
+    "fujidai.net": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "富士大学",
+        "en_US": null
+      }
+    },
+    "morioka-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "盛岡大学",
+        "en_US": null
+      }
+    },
+    "senshu-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "専修大学",
+        "en_US": null
+      }
+    },
+    "shokei.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "尚絅学院大学",
+        "en_US": null
+      }
+    },
+    "sendaidaigaku.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "仙台大学",
+        "en_US": null
+      }
+    },
+    "sendai-shirayuri.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "仙台白百合女子大学",
+        "en_US": null
+      }
+    },
+    "tohoku-gakuin.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東北学院大学",
+        "en_US": null
+      }
+    },
+    "tohtech.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東北工業大学",
+        "en_US": null
+      }
+    },
+    "mishima.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東北生活文化大学",
+        "en_US": null
+      }
+    },
+    "tfu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東北福祉大学",
+        "en_US": null
+      }
+    },
+    "tbgu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東北文化学園大学",
+        "en_US": null
+      }
+    },
+    "tohoku-pharm.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東北医科薬科大学",
+        "en_US": null
+      }
+    },
+    "mgu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "宮城学院女子大学",
+        "en_US": null
+      }
+    },
+    "well.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "秋田看護福祉大学",
+        "en_US": null
+      }
+    },
+    "rcakita.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "日本赤十字秋田看護大学",
+        "en_US": null
+      }
+    },
+    "nau.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "ノースアジア大学",
+        "en_US": null
+      }
+    },
+    "tuad.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東北芸術工科大学",
+        "en_US": null
+      }
+    },
+    "koeki-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東北公益文科大学",
+        "en_US": null
+      }
+    },
+    "t-bunkyo.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東北文教大学",
+        "en_US": null
+      }
+    },
+    "iwakimu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "いわき明星大学",
+        "en_US": null
+      }
+    },
+    "ohu-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "奥羽大学",
+        "en_US": null
+      }
+    },
+    "koriyama-kgc.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "郡山女子大学",
+        "en_US": null
+      }
+    },
+    "shk.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東日本国際大学",
+        "en_US": null
+      }
+    },
+    "fukushima-college.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "福島学院大学",
+        "en_US": null
+      }
+    },
+    "icc.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "茨城キリスト教大学",
+        "en_US": null
+      }
+    },
+    "tsukuba-g.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "筑波学院大学",
+        "en_US": null
+      }
+    },
+    "ktt.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "つくば国際大学",
+        "en_US": null
+      }
+    },
+    "tokiwa.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "常磐大学",
+        "en_US": null
+      }
+    },
+    "nihonwellness.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "日本ウェルネススポーツ大学",
+        "en_US": null
+      }
+    },
+    "rku.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "流通経済大学",
+        "en_US": null
+      }
+    },
+    "ashitech.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "足利工業大学",
+        "en_US": null
+      }
+    },
+    "kyowa-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "宇都宮共和大学",
+        "en_US": null
+      }
+    },
+    "iuhw.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "国際医療福祉大学",
+        "en_US": null
+      }
+    },
+    "sakushin-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "作新学院大学",
+        "en_US": null
+      }
+    },
+    "jichi.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "自治医科大学",
+        "en_US": null
+      }
+    },
+    "dokkyomed.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "獨協医科大学",
+        "en_US": null
+      }
+    },
+    "hakuoh.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "白鴎大学",
+        "en_US": null
+      }
+    },
+    "bunsei.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "文星芸術大学",
+        "en_US": null
+      }
+    },
+    "kanto-gakuen.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "関東学園大学",
+        "en_US": null
+      }
+    },
+    "kyoai.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "共愛学園前橋国際大学",
+        "en_US": null
+      }
+    },
+    "kiryu-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "桐生大学",
+        "en_US": null
+      }
+    },
+    "shoken-gakuen.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "群馬医療福祉大学",
+        "en_US": null
+      }
+    },
+    "paz.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "群馬パース大学",
+        "en_US": null
+      }
+    },
+    "jobu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "上武大学",
+        "en_US": null
+      }
+    },
+    "souzou.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "創造学園大学",
+        "en_US": null
+      }
+    },
+    "takasaki-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "高崎健康福祉大学",
+        "en_US": null
+      }
+    },
+    "tuc.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "高崎商科大学",
+        "en_US": null
+      }
+    },
+    "tokyo-fukushi.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京福祉大学",
+        "en_US": null
+      }
+    },
+    "urawa.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "浦和大学",
+        "en_US": null
+      }
+    },
+    "kyoei.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "共栄大学",
+        "en_US": null
+      }
+    },
+    "saitama-med.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "埼玉医科大学",
+        "en_US": null
+      }
+    },
+    "saigaku.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "埼玉学園大学",
+        "en_US": null
+      }
+    },
+    "sit.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "埼玉工業大学",
+        "en_US": null
+      }
+    },
+    "jumonji-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "十文字学園女子大学",
+        "en_US": null
+      }
+    },
+    "josai.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "城西大学",
+        "en_US": null
+      }
+    },
+    "shobi-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "尚美学園大学",
+        "en_US": null
+      }
+    },
+    "eiyo.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "女子栄養大学",
+        "en_US": null
+      }
+    },
+    "surugadai.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "駿河台大学",
+        "en_US": null
+      }
+    },
+    "seigakuin.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "聖学院大学",
+        "en_US": null
+      }
+    },
+    "bunri-c.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "西武文理大学",
+        "en_US": null
+      }
+    },
+    "tiu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京国際大学",
+        "en_US": null
+      }
+    },
+    "tohto.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東都医療大学",
+        "en_US": null
+      }
+    },
+    "toho-music.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東邦音楽大学",
+        "en_US": null
+      }
+    },
+    "dokkyo.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "獨協大学",
+        "en_US": null
+      }
+    },
+    "nims.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "日本医療科学大学",
+        "en_US": null
+      }
+    },
+    "nit.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "日本工業大学",
+        "en_US": null
+      }
+    },
+    "jhsu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "日本保健医療大学",
+        "en_US": null
+      }
+    },
+    "nihonyakka.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "日本薬科大学",
+        "en_US": null
+      }
+    },
+    "human.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "人間総合科学大学",
+        "en_US": null
+      }
+    },
+    "bunkyo.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "文教大学",
+        "en_US": null
+      }
+    },
+    "hiu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "平成国際大学",
+        "en_US": null
+      }
+    },
+    "musa.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "武蔵野学院大学",
+        "en_US": null
+      }
+    },
+    "meikai.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "明海大学",
+        "en_US": null
+      }
+    },
+    "kaichi.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "開智国際大学",
+        "en_US": null
+      }
+    },
+    "iot.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "ものつくり大学",
+        "en_US": null
+      }
+    },
+    "aikoku-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "愛国学園大学",
+        "en_US": null
+      }
+    },
+    "uekusa.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "植草学園大学",
+        "en_US": null
+      }
+    },
+    "edogawa-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "江戸川大学",
+        "en_US": null
+      }
+    },
+    "kameda.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "亀田医療大学",
+        "en_US": null
+      }
+    },
+    "kgwu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "川村学園女子大学",
+        "en_US": null
+      }
+    },
+    "kandagaigo.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "神田外語大学",
+        "en_US": null
+      }
+    },
+    "u-keiai.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "敬愛大学",
+        "en_US": null
+      }
+    },
+    "budo-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "国際武道大学",
+        "en_US": null
+      }
+    },
+    "saniku.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "三育学院大学",
+        "en_US": null
+      }
+    },
+    "shumei-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "秀明大学",
+        "en_US": null
+      }
+    },
+    "shukutoku.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "淑徳大学",
+        "en_US": null
+      }
+    },
+    "jiu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "城西国際大学",
+        "en_US": null
+      }
+    },
+    "seitoku.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "聖徳大学",
+        "en_US": null
+      }
+    },
+    "seiwa-univ.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "清和大学",
+        "en_US": null
+      }
+    },
+    "cis.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "千葉科学大学",
+        "en_US": null
+      }
+    },
+    "cku.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "千葉経済大学",
+        "en_US": null
+      }
+    },
+    "it-chiba.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "千葉工業大学",
+        "en_US": null
+      }
+    },
+    "cuc.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "千葉商科大学",
+        "en_US": null
+      }
+    },
+    "cgu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "中央学院大学",
+        "en_US": null
+      }
+    },
+    "tci.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京基督教大学",
+        "en_US": null
+      }
+    },
+    "tuis.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京情報大学",
+        "en_US": null
+      }
+    },
+    "ryotokuji-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "了徳寺大学",
+        "en_US": null
+      }
+    },
+    "reitaku-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "麗澤大学",
+        "en_US": null
+      }
+    },
+    "wayo.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "和洋女子大学",
+        "en_US": null
+      }
+    },
+    "azabu-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "麻布大学",
+        "en_US": null
+      }
+    },
+    "sbi-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "SBI大学院大学",
+        "en_US": null
+      }
+    },
+    "kanagawa-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "神奈川大学",
+        "en_US": null
+      }
+    },
+    "kait.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "神奈川工科大学",
+        "en_US": null
+      }
+    },
+    "kdu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "神奈川歯科大学",
+        "en_US": null
+      }
+    },
+    "kamakura-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "鎌倉女子大学",
+        "en_US": null
+      }
+    },
+    "univ.kanto-gakuin.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "関東学院大学",
+        "en_US": null
+      }
+    },
+    "sagami-wu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "相模女子大学",
+        "en_US": null
+      }
+    },
+    "shoin-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "松蔭大学",
+        "en_US": null
+      }
+    },
+    "sums.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "湘南医療大学",
+        "en_US": null
+      }
+    },
+    "shonan-it.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "湘南工科大学",
+        "en_US": null
+      }
+    },
+    "iisec.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "情報セキュリティ大学院大学",
+        "en_US": null
+      }
+    },
+    "tosei-showa-music.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "昭和音楽大学",
+        "en_US": null
+      }
+    },
+    "seisa.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "星槎大学",
+        "en_US": null
+      }
+    },
+    "marianna-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "聖マリアンナ医科大学",
+        "en_US": null
+      }
+    },
+    "senzoku.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "洗足学園音楽大学",
+        "en_US": null
+      }
+    },
+    "tsurumi-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "鶴見大学",
+        "en_US": null
+      }
+    },
+    "dcu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "田園調布学園大学",
+        "en_US": null
+      }
+    },
+    "cc.toin.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "桐蔭横浜大学",
+        "en_US": null
+      }
+    },
+    "u-tokai.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東海大学",
+        "en_US": null
+      }
+    },
+    "toyoeiwa.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東洋英和女学院大学",
+        "en_US": null
+      }
+    },
+    "eiga.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "日本映画大学",
+        "en_US": null
+      }
+    },
+    "ferris.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "フェリス女学院大学",
+        "en_US": null
+      }
+    },
+    "yashima.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "八洲学園大学",
+        "en_US": null
+      }
+    },
+    "shodai.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "横浜商科大学",
+        "en_US": null
+      }
+    },
+    "soei.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "横浜創英大学",
+        "en_US": null
+      }
+    },
+    "yokohama-art.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "横浜美術大学",
+        "en_US": null
+      }
+    },
+    "hamayaku.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "横浜薬科大学",
+        "en_US": null
+      }
+    },
+    "aoyama.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "青山学院大学",
+        "en_US": null
+      }
+    },
+    "asia-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "亜細亜大学",
+        "en_US": null
+      }
+    },
+    "atomi.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "跡見学園女子大学",
+        "en_US": null
+      }
+    },
+    "uenogakuen.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "上野学園大学",
+        "en_US": null
+      }
+    },
+    "toho-univ.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "映画専門大学院大学",
+        "en_US": null
+      }
+    },
+    "obirin.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "桜美林大学",
+        "en_US": null
+      }
+    },
+    "gakuin.otsuma.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "大妻女子大学",
+        "en_US": null
+      }
+    },
+    "o-hara.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "大原大学院大学",
+        "en_US": null
+      }
+    },
+    "kaetsu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "嘉悦大学",
+        "en_US": null
+      }
+    },
+    "gakushuin.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "学習院大学",
+        "en_US": null
+      }
+    },
+    "gwc.gakushuin.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "学習院女子大学",
+        "en_US": null
+      }
+    },
+    "kitasato-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "北里大学",
+        "en_US": null
+      }
+    },
+    "kyoritsu-wu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "共立女子大学",
+        "en_US": null
+      }
+    },
+    "kyorin-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "杏林大学",
+        "en_US": null
+      }
+    },
+    "kunitachi.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "国立音楽大学",
+        "en_US": null
+      }
+    },
+    "mba.globis.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "グロービス経営大学院大学",
+        "en_US": null
+      }
+    },
+    "keio.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "慶應義塾大学",
+        "en_US": null
+      }
+    },
+    "keisen.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "恵泉女学園大学",
+        "en_US": null
+      }
+    },
+    "kogakuin.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "工学院大学",
+        "en_US": null
+      }
+    },
+    "kokugakuin.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "國學院大學",
+        "en_US": null
+      }
+    },
+    "icu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "国際基督教大学",
+        "en_US": null
+      }
+    },
+    "icabs.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "国際仏教学大学院大学",
+        "en_US": null
+      }
+    },
+    "kokushikan.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "国士舘大学",
+        "en_US": null
+      }
+    },
+    "hosen.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "こども教育宝仙大学",
+        "en_US": null
+      }
+    },
+    "komazawa-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "駒澤大学",
+        "en_US": null
+      }
+    },
+    "komajo.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "駒沢女子大学",
+        "en_US": null
+      }
+    },
+    "sanno.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "産業能率大学",
+        "en_US": null
+      }
+    },
+    "mpd.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "事業構想大学院大学",
+        "en_US": null
+      }
+    },
+    "jissen.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "実践女子大学",
+        "en_US": null
+      }
+    },
+    "shibaura-it.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "芝浦工業大学",
+        "en_US": null
+      }
+    },
+    "juntendo.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "順天堂大学",
+        "en_US": null
+      }
+    },
+    "sophia.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "上智大学",
+        "en_US": null
+      }
+    },
+    "showa-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "昭和大学",
+        "en_US": null
+      }
+    },
+    "swu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "昭和女子大学",
+        "en_US": null
+      }
+    },
+    "shoyaku.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "昭和薬科大学",
+        "en_US": null
+      }
+    },
+    "joshibi.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "女子美術大学",
+        "en_US": null
+      }
+    },
+    "daigaku.shiraume.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "白梅学園大学",
+        "en_US": null
+      }
+    },
+    "shirayuri.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "白百合女子大学",
+        "en_US": null
+      }
+    },
+    "sugino-fc.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "杉野服飾大学",
+        "en_US": null
+      }
+    },
+    "seikei.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "成蹊大学",
+        "en_US": null
+      }
+    },
+    "seijo.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "成城大学",
+        "en_US": null
+      }
+    },
+    "soka.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "創価大学",
+        "en_US": null
+      }
+    },
+    "u-sacred-heart.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "聖心女子大学",
+        "en_US": null
+      }
+    },
+    "seisen-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "清泉女子大学",
+        "en_US": null
+      }
+    },
+    "slcn.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "聖路加国際大学",
+        "en_US": null
+      }
+    },
+    "tais.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "大正大学",
+        "en_US": null
+      }
+    },
+    "daito.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "大東文化大学",
+        "en_US": null
+      }
+    },
+    "takachiho.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "高千穂大学",
+        "en_US": null
+      }
+    },
+    "takushoku-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "拓殖大学",
+        "en_US": null
+      }
+    },
+    "tama.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "多摩大学",
+        "en_US": null
+      }
+    },
+    "tamagawa.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "玉川大学",
+        "en_US": null
+      }
+    },
+    "tamabi.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "多摩美術大学",
+        "en_US": null
+      }
+    },
+    "chuo-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "中央大学",
+        "en_US": null
+      }
+    },
+    "tsuda.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "津田塾大学",
+        "en_US": null
+      }
+    },
+    "teikyo-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "帝京大学",
+        "en_US": null
+      }
+    },
+    "ntu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "帝京科学大学",
+        "en_US": null
+      }
+    },
+    "thu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "帝京平成大学",
+        "en_US": null
+      }
+    },
+    "dhw.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "デジタルハリウッド大学",
+        "en_US": null
+      }
+    },
+    "tau.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京有明医療大学",
+        "en_US": null
+      }
+    },
+    "tokyo-med.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京医科大学",
+        "en_US": null
+      }
+    },
+    "u-ths.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京医療学院大学",
+        "en_US": null
+      }
+    },
+    "thcu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京医療保健大学",
+        "en_US": null
+      }
+    },
+    "tokyo-ondai.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京音楽大学",
+        "en_US": null
+      }
+    },
+    "tokyo-kasei.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京家政大学",
+        "en_US": null
+      }
+    },
+    "kasei-gakuin.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京家政学院大学",
+        "en_US": null
+      }
+    },
+    "tku.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京経済大学",
+        "en_US": null
+      }
+    },
+    "teu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京工科大学",
+        "en_US": null
+      }
+    },
+    "t-kougei.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京工芸大学",
+        "en_US": null
+      }
+    },
+    "tdc.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京歯科大学",
+        "en_US": null
+      }
+    },
+    "jikei.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京慈恵会医科大学",
+        "en_US": null
+      }
+    },
+    "t-junshin.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京純心大学",
+        "en_US": null
+      }
+    },
+    "tjk.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京女学館大学",
+        "en_US": null
+      }
+    },
+    "office.twcu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京女子大学",
+        "en_US": null
+      }
+    },
+    "twmu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京女子医科大学",
+        "en_US": null
+      }
+    },
+    "twcpe.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京女子体育大学",
+        "en_US": null
+      }
+    },
+    "tuts.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京神学大学",
+        "en_US": null
+      }
+    },
+    "tsc-05.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京聖栄大学",
+        "en_US": null
+      }
+    },
+    "tsu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京成徳大学",
+        "en_US": null
+      }
+    },
+    "zokei.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京造形大学",
+        "en_US": null
+      }
+    },
+    "atom.dendai.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京電機大学",
+        "en_US": null
+      }
+    },
+    "tcu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京都市大学",
+        "en_US": null
+      }
+    },
+    "nodai.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京農業大学",
+        "en_US": null
+      }
+    },
+    "fuji.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京富士大学",
+        "en_US": null
+      }
+    },
+    "tokyomirai.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京未来大学",
+        "en_US": null
+      }
+    },
+    "toyaku.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京薬科大学",
+        "en_US": null
+      }
+    },
+    "tus.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東京理科大学",
+        "en_US": null
+      }
+    },
+    "toho-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東邦大学",
+        "en_US": null
+      }
+    },
+    "tohomusic.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "桐朋学園大学院大学",
+        "en_US": null
+      }
+    },
+    "toyo.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東洋大学",
+        "en_US": null
+      }
+    },
+    "tyg.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東洋学園大学",
+        "en_US": null
+      }
+    },
+    "nishogakusha-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "二松學舍大学",
+        "en_US": null
+      }
+    },
+    "nihon-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "日本大学",
+        "en_US": null
+      }
+    },
+    "college.nms.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "日本医科大学",
+        "en_US": null
+      }
+    },
+    "kyoiku-u.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "日本教育大学院大学",
+        "en_US": null
+      }
+    },
+    "ndu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "日本歯科大学",
+        "en_US": null
+      }
+    },
+    "jcsw.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "日本社会事業大学",
+        "en_US": null
+      }
+    },
+    "nvlu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "日本獣医生命科学大学",
+        "en_US": null
+      }
+    },
+    "jwu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "日本女子大学",
+        "en_US": null
+      }
+    },
+    "jwcpe.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "日本女子体育大学",
+        "en_US": null
+      }
+    },
+    "redcross.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "日本赤十字看護大学",
+        "en_US": null
+      }
+    },
+    "nittai.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "日本体育大学",
+        "en_US": null
+      }
+    },
+    "nihonbunka-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "日本文化大学",
+        "en_US": null
+      }
+    },
+    "hollywood.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "ハリウッド大学院大学",
+        "en_US": null
+      }
+    },
+    "bbt.ac": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "ビジネス・ブレークスルー大学",
+        "en_US": null
+      }
+    },
+    "bwu.bunka.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "文化学園大学",
+        "en_US": null
+      }
+    },
+    "bfgu-bunka.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "文化ファッション大学院大学",
+        "en_US": null
+      }
+    },
+    "u-bunkyo.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "文京学院大学",
+        "en_US": null
+      }
+    },
+    "hosei.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "法政大学",
+        "en_US": null
+      }
+    },
+    "hoshi.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "星薬科大学",
+        "en_US": null
+      }
+    },
+    "musashi.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "武蔵大学",
+        "en_US": null
+      }
+    },
+    "musashino-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "武蔵野大学",
+        "en_US": null
+      }
+    },
+    "musashino-music.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "武蔵野音楽大学",
+        "en_US": null
+      }
+    },
+    "musabi.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "武蔵野美術大学",
+        "en_US": null
+      }
+    },
+    "meiji.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "明治大学",
+        "en_US": null
+      }
+    },
+    "meijigakuin.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "明治学院大学",
+        "en_US": null
+      }
+    },
+    "my-pharm.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "明治薬科大学",
+        "en_US": null
+      }
+    },
+    "meisei-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "明星大学",
+        "en_US": null
+      }
+    },
+    "mejiro.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "目白大学",
+        "en_US": null
+      }
+    },
+    "univ.yamazaki.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "ヤマザキ学園大学",
+        "en_US": null
+      }
+    },
+    "rikkyo.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "立教大学",
+        "en_US": null
+      }
+    },
+    "ris.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "立正大学",
+        "en_US": null
+      }
+    },
+    "luther.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "ルーテル学院大学",
+        "en_US": null
+      }
+    },
+    "lec.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "LEC東京リーガルマインド大学院大学",
+        "en_US": null
+      }
+    },
+    "wako.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "和光大学",
+        "en_US": null
+      }
+    },
+    "waseda.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "早稲田大学",
+        "en_US": null
+      }
+    },
+    "keiwa-c.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "敬和学園大学",
+        "en_US": null
+      }
+    },
+    "iuj.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "国際大学",
+        "en_US": null
+      }
+    },
+    "jigyo.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "事業創造大学院大学",
+        "en_US": null
+      }
+    },
+    "nagaokauniv.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "長岡大学",
+        "en_US": null
+      }
+    },
+    "nagaoka-id.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "長岡造形大学",
+        "en_US": null
+      }
+    },
+    "nuhw.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "新潟医療福祉大学",
+        "en_US": null
+      }
+    },
+    "niigataum.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "新潟経営大学",
+        "en_US": null
+      }
+    },
+    "niit.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "新潟工科大学",
+        "en_US": null
+      }
+    },
+    "nuis.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "新潟国際情報大学",
+        "en_US": null
+      }
+    },
+    "nsu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "新潟産業大学",
+        "en_US": null
+      }
+    },
+    "n-seiryo.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "新潟青陵大学",
+        "en_US": null
+      }
+    },
+    "nupals.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "新潟薬科大学",
+        "en_US": null
+      }
+    },
+    "nur.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "新潟リハビリテーション大学",
+        "en_US": null
+      }
+    },
+    "kenkoudai.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "健康科学大学",
+        "en_US": null
+      }
+    },
+    "min.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "身延山大学",
+        "en_US": null
+      }
+    },
+    "yamanashi-eiwa.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "山梨英和大学",
+        "en_US": null
+      }
+    },
+    "ygu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "山梨学院大学",
+        "en_US": null
+      }
+    },
+    "saku.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "佐久大学",
+        "en_US": null
+      }
+    },
+    "suwa.tus.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "諏訪東京理科大学",
+        "en_US": null
+      }
+    },
+    "seisen-jc.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "清泉女学院大学",
+        "en_US": null
+      }
+    },
+    "nagano.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "長野大学",
+        "en_US": null
+      }
+    },
+    "shitoku.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "長野保健医療大学",
+        "en_US": null
+      }
+    },
+    "matsumoto-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "松本大学",
+        "en_US": null
+      }
+    },
+    "mdu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "松本歯科大学",
+        "en_US": null
+      }
+    },
+    "takaoka.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "高岡法科大学",
+        "en_US": null
+      }
+    },
+    "tuins.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "富山国際大学",
+        "en_US": null
+      }
+    },
+    "kanazawa-med.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "金沢医科大学",
+        "en_US": null
+      }
+    },
+    "kanazawa-gu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "金沢学院大学",
+        "en_US": null
+      }
+    },
+    "kanazawa-it.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "金沢工業大学",
+        "en_US": null
+      }
+    },
+    "seiryo-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "金沢星稜大学",
+        "en_US": null
+      }
+    },
+    "kinjo.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "金城大学",
+        "en_US": null
+      }
+    },
+    "hokuriku-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "北陸大学",
+        "en_US": null
+      }
+    },
+    "hokurikugakuin.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "北陸学院大学",
+        "en_US": null
+      }
+    },
+    "jindai.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "仁愛大学",
+        "en_US": null
+      }
+    },
+    "fukui-ut.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "福井工業大学",
+        "en_US": null
+      }
+    },
+    "asahi-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "朝日大学",
+        "en_US": null
+      }
+    },
+    "u-gifu-ms.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "岐阜医療科学大学",
+        "en_US": null
+      }
+    },
+    "gifu-keizai.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "岐阜経済大学",
+        "en_US": null
+      }
+    },
+    "gijodai.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "岐阜女子大学",
+        "en_US": null
+      }
+    },
+    "shotoku.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "岐阜聖徳学園大学",
+        "en_US": null
+      }
+    },
+    "chukyogakuin-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "中京学院大学",
+        "en_US": null
+      }
+    },
+    "chubu-gu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "中部学院大学",
+        "en_US": null
+      }
+    },
+    "tokaigakuin-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東海学院大学",
+        "en_US": null
+      }
+    },
+    "shizuoka-eiwa.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "静岡英和学院大学",
+        "en_US": null
+      }
+    },
+    "ssu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "静岡産業大学",
+        "en_US": null
+      }
+    },
+    "suw.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "静岡福祉大学",
+        "en_US": null
+      }
+    },
+    "sist.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "静岡理工科大学",
+        "en_US": null
+      }
+    },
+    "seirei.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "聖隷クリストファー大学",
+        "en_US": null
+      }
+    },
+    "tokoha-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "常葉大学",
+        "en_US": null
+      }
+    },
+    "hgu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "浜松学院大学",
+        "en_US": null
+      }
+    },
+    "gpi.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "光産業創成大学院大学",
+        "en_US": null
+      }
+    },
+    "aichi-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "愛知大学",
+        "en_US": null
+      }
+    },
+    "aichi-med-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "愛知医科大学",
+        "en_US": null
+      }
+    },
+    "agu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "愛知学院大学",
+        "en_US": null
+      }
+    },
+    "gakusen.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "愛知学泉大学",
+        "en_US": null
+      }
+    },
+    "aut.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "愛知工科大学",
+        "en_US": null
+      }
+    },
+    "ait.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "愛知工業大学",
+        "en_US": null
+      }
+    },
+    "asu-g.net": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "愛知産業大学",
+        "en_US": null
+      }
+    },
+    "aasa.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "愛知淑徳大学",
+        "en_US": null
+      }
+    },
+    "aichi-toho.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "愛知東邦大学",
+        "en_US": null
+      }
+    },
+    "abu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "愛知文教大学",
+        "en_US": null
+      }
+    },
+    "mizuho-c.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "愛知みずほ大学",
+        "en_US": null
+      }
+    },
+    "ohkagakuen-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "桜花学園大学",
+        "en_US": null
+      }
+    },
+    "okazaki.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "岡崎女子大学",
+        "en_US": null
+      }
+    },
+    "kinjo-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "金城学院大学",
+        "en_US": null
+      }
+    },
+    "sgk.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "至学館大学",
+        "en_US": null
+      }
+    },
+    "shubun.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "修文大学",
+        "en_US": null
+      }
+    },
+    "sugiyama-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "椙山女学園大学",
+        "en_US": null
+      }
+    },
+    "seijoh-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "星城大学",
+        "en_US": null
+      }
+    },
+    "daido-it.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "大同大学",
+        "en_US": null
+      }
+    },
+    "chukyo-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "中京大学",
+        "en_US": null
+      }
+    },
+    "chubu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "中部大学",
+        "en_US": null
+      }
+    },
+    "tokaigakuen-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東海学園大学",
+        "en_US": null
+      }
+    },
+    "doho.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "同朋大学",
+        "en_US": null
+      }
+    },
+    "toyota-ti.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "豊田工業大学",
+        "en_US": null
+      }
+    },
+    "sozo.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "豊橋創造大学",
+        "en_US": null
+      }
+    },
+    "meion.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "名古屋音楽大学",
+        "en_US": null
+      }
+    },
+    "nufs.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "名古屋外国語大学",
+        "en_US": null
+      }
+    },
+    "ngu.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "名古屋学院大学",
+        "en_US": null
+      }
+    },
+    "nuas.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "名古屋学芸大学",
+        "en_US": null
+      }
+    },
+    "nagoya-ku.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "名古屋経済大学",
+        "en_US": null
+      }
+    },
+    "nua.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "名古屋芸術大学",
+        "en_US": null
+      }
+    },
+    "nagoya-su.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "名古屋産業大学",
+        "en_US": null
+      }
+    },
+    "nucba.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "名古屋商科大学",
+        "en_US": null
+      }
+    },
+    "nagoya-wu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "名古屋女子大学",
+        "en_US": null
+      }
+    },
+    "nzu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "名古屋造形大学",
+        "en_US": null
+      }
+    },
+    "nagoya-bunri.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "名古屋文理大学",
+        "en_US": null
+      }
+    },
+    "nanzan-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "南山大学",
+        "en_US": null
+      }
+    },
+    "rctoyota.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "日本赤十字豊田看護大学",
+        "en_US": null
+      }
+    },
+    "n-fukushi.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "日本福祉大学",
+        "en_US": null
+      }
+    },
+    "uhe.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "人間環境大学",
+        "en_US": null
+      }
+    },
+    "fujita-hu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "藤田保健衛生大学",
+        "en_US": null
+      }
+    },
+    "meijo-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "名城大学",
+        "en_US": null
+      }
+    },
+    "kogakkan-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "皇學館大学",
+        "en_US": null
+      }
+    },
+    "suzuka-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "鈴鹿医療科学大学",
+        "en_US": null
+      }
+    },
+    "suzuka-iu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "鈴鹿大学",
+        "en_US": null
+      }
+    },
+    "mie-chukyo-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "三重中京大学",
+        "en_US": null
+      }
+    },
+    "yokkaichi-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "四日市大学",
+        "en_US": null
+      }
+    },
+    "y-nm.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "四日市看護医療大学",
+        "en_US": null
+      }
+    },
+    "seian.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "成安造形大学",
+        "en_US": null
+      }
+    },
+    "seisen.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "聖泉大学",
+        "en_US": null
+      }
+    },
+    "nagahama-i-bio.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "長浜バイオ大学",
+        "en_US": null
+      }
+    },
+    "newton.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "びわこ学院大学",
+        "en_US": null
+      }
+    },
+    "biwako-seikei.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "びわこ成蹊スポーツ大学",
+        "en_US": null
+      }
+    },
+    "otani.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "大谷大学",
+        "en_US": null
+      }
+    },
+    "kyoto-msc.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "京都医療科学大学",
+        "en_US": null
+      }
+    },
+    "kufs.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "京都外国語大学",
+        "en_US": null
+      }
+    },
+    "kyotogakuen.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "京都学園大学",
+        "en_US": null
+      }
+    },
+    "kyotokacho-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "京都華頂大学",
+        "en_US": null
+      }
+    },
+    "kyotokango.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "京都看護大学",
+        "en_US": null
+      }
+    },
+    "koka.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "京都光華女子大学",
+        "en_US": null
+      }
+    },
+    "kyoto-saga.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "京都嵯峨芸術大学",
+        "en_US": null
+      }
+    },
+    "kyoto-su.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "京都産業大学",
+        "en_US": null
+      }
+    },
+    "kcg.edu": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "京都情報大学院大学",
+        "en_US": null
+      }
+    },
+    "kyoto-wu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "京都女子大学",
+        "en_US": null
+      }
+    },
+    "kyoto-seika.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "京都精華大学",
+        "en_US": null
+      }
+    },
+    "kyoto-art.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "京都造形芸術大学",
+        "en_US": null
+      }
+    },
+    "tachibana-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "京都橘大学",
+        "en_US": null
+      }
+    },
+    "notredame.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "京都ノートルダム女子大学",
+        "en_US": null
+      }
+    },
+    "kyobi.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "京都美術工芸大学",
+        "en_US": null
+      }
+    },
+    "kbu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "京都文教大学",
+        "en_US": null
+      }
+    },
+    "kyoto-phu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "京都薬科大学",
+        "en_US": null
+      }
+    },
+    "shuchiin.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "種智院大学",
+        "en_US": null
+      }
+    },
+    "uv.seibi-gakuen.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "成美大学",
+        "en_US": null
+      }
+    },
+    "doshisha.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "同志社大学",
+        "en_US": null
+      }
+    },
+    "dwc.doshisha.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "同志社女子大学",
+        "en_US": null
+      }
+    },
+    "hanazono.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "花園大学",
+        "en_US": null
+      }
+    },
+    "bukkyo-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "佛教大学",
+        "en_US": null
+      }
+    },
+    "heian.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "平安女学院大学",
+        "en_US": null
+      }
+    },
+    "meiji-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "明治国際医療大学",
+        "en_US": null
+      }
+    },
+    "ritsumei.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "立命館大学",
+        "en_US": null
+      }
+    },
+    "ryukoku.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "龍谷大学",
+        "en_US": null
+      }
+    },
+    "univ.aino.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "藍野大学",
+        "en_US": null
+      }
+    },
+    "otemon.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "追手門学院大学",
+        "en_US": null
+      }
+    },
+    "osaka-aoyama.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "大阪青山大学",
+        "en_US": null
+      }
+    },
+    "osaka-med.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "大阪医科大学",
+        "en_US": null
+      }
+    },
+    "osaka-ohtani.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "大阪大谷大学",
+        "en_US": null
+      }
+    },
+    "daion.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "大阪音楽大学",
+        "en_US": null
+      }
+    },
+    "osaka-gu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "大阪学院大学",
+        "en_US": null
+      }
+    },
+    "kawasakigakuen.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "大阪河崎リハビリテーション大学",
+        "en_US": null
+      }
+    },
+    "tourism.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "大阪観光大学",
+        "en_US": null
+      }
+    },
+    "osaka-ue.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "大阪経済大学",
+        "en_US": null
+      }
+    },
+    "keiho-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "大阪経済法科大学",
+        "en_US": null
+      }
+    },
+    "osaka-geidai.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "大阪芸術大学",
+        "en_US": null
+      }
+    },
+    "oit.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "大阪工業大学",
+        "en_US": null
+      }
+    },
+    "oiu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "大阪国際大学",
+        "en_US": null
+      }
+    },
+    "osaka-sandai.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "大阪産業大学",
+        "en_US": null
+      }
+    },
+    "osaka-dent.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "大阪歯科大学",
+        "en_US": null
+      }
+    },
+    "osaka-shoin.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "大阪樟蔭女子大学",
+        "en_US": null
+      }
+    },
+    "ouc.daishodai.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "大阪商業大学",
+        "en_US": null
+      }
+    },
+    "wilmina.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "大阪女学院大学",
+        "en_US": null
+      }
+    },
+    "univ.osaka-seikei.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "大阪成蹊大学",
+        "en_US": null
+      }
+    },
+    "jonan.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "大阪総合保育大学",
+        "en_US": null
+      }
+    },
+    "ouhs.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "大阪体育大学",
+        "en_US": null
+      }
+    },
+    "osakac.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "大阪電気通信大学",
+        "en_US": null
+      }
+    },
+    "ohs.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "大阪人間科学大学",
+        "en_US": null
+      }
+    },
+    "butsuryo.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "大阪物療大学",
+        "en_US": null
+      }
+    },
+    "ohsu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "大阪保健医療大学",
+        "en_US": null
+      }
+    },
+    "oups.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "大阪薬科大学",
+        "en_US": null
+      }
+    },
+    "yukioka-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "大阪行岡医療大学",
+        "en_US": null
+      }
+    },
+    "kansai-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "関西大学",
+        "en_US": null
+      }
+    },
+    "kmu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "関西医科大学",
+        "en_US": null
+      }
+    },
+    "kansai.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "関西医療大学",
+        "en_US": null
+      }
+    },
+    "kansaigaidai.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "関西外国語大学",
+        "en_US": null
+      }
+    },
+    "fuksi-kagk-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "関西福祉科学大学",
+        "en_US": null
+      }
+    },
+    "kindai.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "近畿大学",
+        "en_US": null
+      }
+    },
+    "ghsj.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "滋慶医療科学大学院大学",
+        "en_US": null
+      }
+    },
+    "shijonawate-gakuen.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "四條畷学園大学",
+        "en_US": null
+      }
+    },
+    "shitennoji.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "四天王寺大学",
+        "en_US": null
+      }
+    },
+    "setsunan.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "摂南大学",
+        "en_US": null
+      }
+    },
+    "kinran.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "千里金蘭大学",
+        "en_US": null
+      }
+    },
+    "soai.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "相愛大学",
+        "en_US": null
+      }
+    },
+    "tgu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "太成学院大学",
+        "en_US": null
+      }
+    },
+    "tezuka-gu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "帝塚山学院大学",
+        "en_US": null
+      }
+    },
+    "sftokiwakai.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "常磐会学園大学",
+        "en_US": null
+      }
+    },
+    "baika.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "梅花女子大学",
+        "en_US": null
+      }
+    },
+    "hagoromo.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "羽衣国際大学",
+        "en_US": null
+      }
+    },
+    "hannan-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "阪南大学",
+        "en_US": null
+      }
+    },
+    "higashiosaka.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東大阪大学",
+        "en_US": null
+      }
+    },
+    "poole.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "プール学院大学",
+        "en_US": null
+      }
+    },
+    "andrew.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "桃山学院大学",
+        "en_US": null
+      }
+    },
+    "morinomiya-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "森ノ宮医療大学",
+        "en_US": null
+      }
+    },
+    "yamato-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "大和大学",
+        "en_US": null
+      }
+    },
+    "ashiya-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "芦屋大学",
+        "en_US": null
+      }
+    },
+    "otemae.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "大手前大学",
+        "en_US": null
+      }
+    },
+    "kki.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "関西看護医療大学",
+        "en_US": null
+      }
+    },
+    "kuins.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "関西国際大学",
+        "en_US": null
+      }
+    },
+    "kusw.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "関西福祉大学",
+        "en_US": null
+      }
+    },
+    "kwansei.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "関西学院大学",
+        "en_US": null
+      }
+    },
+    "kindaihimeji-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "姫路大学",
+        "en_US": null
+      }
+    },
+    "koshien.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "甲子園大学",
+        "en_US": null
+      }
+    },
+    "konan-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "甲南大学",
+        "en_US": null
+      }
+    },
+    "konan-wu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "甲南女子大学",
+        "en_US": null
+      }
+    },
+    "kinwu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "神戸医療福祉大学",
+        "en_US": null
+      }
+    },
+    "kaisei.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "神戸海星女子学院大学",
+        "en_US": null
+      }
+    },
+    "kobegakuin.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "神戸学院大学",
+        "en_US": null
+      }
+    },
+    "kobe-du.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "神戸芸術工科大学",
+        "en_US": null
+      }
+    },
+    "kobe-kiu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "神戸国際大学",
+        "en_US": null
+      }
+    },
+    "shoin.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "神戸松蔭女子学院大学",
+        "en_US": null
+      }
+    },
+    "kic.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "神戸情報大学院大学",
+        "en_US": null
+      }
+    },
+    "kobe-c.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "神戸女学院大学",
+        "en_US": null
+      }
+    },
+    "yg.kobe-wu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "神戸女子大学",
+        "en_US": null
+      }
+    },
+    "kobe-shinwa.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "神戸親和女子大学",
+        "en_US": null
+      }
+    },
+    "kobe-tokiwa.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "神戸常盤大学",
+        "en_US": null
+      }
+    },
+    "kobepharma-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "神戸薬科大学",
+        "en_US": null
+      }
+    },
+    "kobe-yamate.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "神戸山手大学",
+        "en_US": null
+      }
+    },
+    "st.thomas.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "聖トマス大学",
+        "en_US": null
+      }
+    },
+    "sonoda-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "園田学園女子大学",
+        "en_US": null
+      }
+    },
+    "takara-univ.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "宝塚大学",
+        "en_US": null
+      }
+    },
+    "tumh.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "宝塚医療大学",
+        "en_US": null
+      }
+    },
+    "himeji-du.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "姫路獨協大学",
+        "en_US": null
+      }
+    },
+    "hyogo-dai.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "兵庫大学",
+        "en_US": null
+      }
+    },
+    "hyo-med.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "兵庫医科大学",
+        "en_US": null
+      }
+    },
+    "huhs.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "兵庫医療大学",
+        "en_US": null
+      }
+    },
+    "mukogawa-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "武庫川女子大学",
+        "en_US": null
+      }
+    },
+    "umds.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "流通科学大学",
+        "en_US": null
+      }
+    },
+    "kio.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "畿央大学",
+        "en_US": null
+      }
+    },
+    "tezukayama-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "帝塚山大学",
+        "en_US": null
+      }
+    },
+    "tenriyorozu-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "天理医療大学",
+        "en_US": null
+      }
+    },
+    "tenri-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "天理大学",
+        "en_US": null
+      }
+    },
+    "nara-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "奈良大学",
+        "en_US": null
+      }
+    },
+    "naragakuen-u.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "奈良学園大学",
+        "en_US": null
+      }
+    },
+    "koyasan-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "高野山大学",
+        "en_US": null
+      }
+    },
+    "tcn.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "鳥取看護大学",
+        "en_US": null
+      }
+    },
+    "owc.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "岡山学院大学",
+        "en_US": null
+      }
+    },
+    "osu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "岡山商科大学",
+        "en_US": null
+      }
+    },
+    "ous.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "岡山理科大学",
+        "en_US": null
+      }
+    },
+    "kawasaki-m.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "川崎医療福祉大学",
+        "en_US": null
+      }
+    },
+    "ipu-japan.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "環太平洋大学",
+        "en_US": null
+      }
+    },
+    "kiui.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "吉備国際大学",
+        "en_US": null
+      }
+    },
+    "kusa.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "倉敷芸術科学大学",
+        "en_US": null
+      }
+    },
+    "ksu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "くらしき作陽大学",
+        "en_US": null
+      }
+    },
+    "sguc.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "山陽学園大学",
+        "en_US": null
+      }
+    },
+    "shujitsu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "就実大学",
+        "en_US": null
+      }
+    },
+    "cjc.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "中国学園大学",
+        "en_US": null
+      }
+    },
+    "ndsu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "ノートルダム清心女子大学",
+        "en_US": null
+      }
+    },
+    "mimasaka.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "美作大学",
+        "en_US": null
+      }
+    },
+    "eum.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "エリザベト音楽大学",
+        "en_US": null
+      }
+    },
+    "jrchcn.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "日本赤十字広島看護大学",
+        "en_US": null
+      }
+    },
+    "hijiyama-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "比治山大学",
+        "en_US": null
+      }
+    },
+    "hue.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "広島経済大学",
+        "en_US": null
+      }
+    },
+    "it-hiroshima.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "広島工業大学",
+        "en_US": null
+      }
+    },
+    "hirokoku-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "広島国際大学",
+        "en_US": null
+      }
+    },
+    "hkg.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "広島国際学院大学",
+        "en_US": null
+      }
+    },
+    "shudo-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "広島修道大学",
+        "en_US": null
+      }
+    },
+    "hju.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "広島女学院大学",
+        "en_US": null
+      }
+    },
+    "hcu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "広島都市学園大学",
+        "en_US": null
+      }
+    },
+    "hbg.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "広島文化学園大学",
+        "en_US": null
+      }
+    },
+    "h-bunkyo.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "広島文教女子大学",
+        "en_US": null
+      }
+    },
+    "fukuyama-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "福山大学",
+        "en_US": null
+      }
+    },
+    "heisei-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "福山平成大学",
+        "en_US": null
+      }
+    },
+    "yasuda-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "安田女子大学",
+        "en_US": null
+      }
+    },
+    "frontier-u.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "宇部フロンティア大学",
+        "en_US": null
+      }
+    },
+    "shiseikan.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "至誠館大学",
+        "en_US": null
+      }
+    },
+    "toua-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "東亜大学",
+        "en_US": null
+      }
+    },
+    "tokuyama-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "徳山大学",
+        "en_US": null
+      }
+    },
+    "baiko.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "梅光学院大学",
+        "en_US": null
+      }
+    },
+    "y-gakugei.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "山口学芸大学",
+        "en_US": null
+      }
+    },
+    "shikoku-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "四国大学",
+        "en_US": null
+      }
+    },
+    "bunri-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "徳島文理大学",
+        "en_US": null
+      }
+    },
+    "sg-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "四国学院大学",
+        "en_US": null
+      }
+    },
+    "takamatsu-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "高松大学",
+        "en_US": null
+      }
+    },
+    "scu-exam.com": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "聖カタリナ大学",
+        "en_US": null
+      }
+    },
+    "matsuyama-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "松山大学",
+        "en_US": null
+      }
+    },
+    "shinonome.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "松山東雲女子大学",
+        "en_US": null
+      }
+    },
+    "knwu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "九州栄養福祉大学",
+        "en_US": null
+      }
+    },
+    "kyukyo-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "九州共立大学",
+        "en_US": null
+      }
+    },
+    "kiu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "九州国際大学",
+        "en_US": null
+      }
+    },
+    "kyusan-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "九州産業大学",
+        "en_US": null
+      }
+    },
+    "kiis.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "九州情報大学",
+        "en_US": null
+      }
+    },
+    "kwuc.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "九州女子大学",
+        "en_US": null
+      }
+    },
+    "kurume-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "久留米大学",
+        "en_US": null
+      }
+    },
+    "kurume-it.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "久留米工業大学",
+        "en_US": null
+      }
+    },
+    "cyber-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "サイバー大学",
+        "en_US": null
+      }
+    },
+    "uoeh-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "産業医科大学",
+        "en_US": null
+      }
+    },
+    "junshin-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "純真学園大学",
+        "en_US": null
+      }
+    },
+    "seinan-gu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "西南学院大学",
+        "en_US": null
+      }
+    },
+    "seinan-jo.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "西南女学院大学",
+        "en_US": null
+      }
+    },
+    "st-mary.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "聖マリア学院大学",
+        "en_US": null
+      }
+    },
+    "daiichi-cps.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "第一薬科大学",
+        "en_US": null
+      }
+    },
+    "chikushi-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "筑紫女学園大学",
+        "en_US": null
+      }
+    },
+    "nakamura-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "中村学園大学",
+        "en_US": null
+      }
+    },
+    "www3.nishitech.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "西日本工業大学",
+        "en_US": null
+      }
+    },
+    "jue.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "日本経済大学",
+        "en_US": null
+      }
+    },
+    "jrckicn.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "日本赤十字九州国際看護大学",
+        "en_US": null
+      }
+    },
+    "fukuoka-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "福岡大学",
+        "en_US": null
+      }
+    },
+    "dfu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "福岡医療福祉大学",
+        "en_US": null
+      }
+    },
+    "fit.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "福岡工業大学",
+        "en_US": null
+      }
+    },
+    "fukuoka-int-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "福岡国際大学",
+        "en_US": null
+      }
+    },
+    "fdcnet.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "福岡歯科大学",
+        "en_US": null
+      }
+    },
+    "fukujo.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "福岡女学院大学",
+        "en_US": null
+      }
+    },
+    "www2.fukujo.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "福岡女学院看護大学",
+        "en_US": null
+      }
+    },
+    "healthcare-m.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "保健医療経営大学",
+        "en_US": null
+      }
+    },
+    "nisikyu-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "西九州大学",
+        "en_US": null
+      }
+    },
+    "kwassui.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "活水女子大学",
+        "en_US": null
+      }
+    },
+    "wesleyan.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "長崎ウエスレヤン大学",
+        "en_US": null
+      }
+    },
+    "nagasaki-gaigo.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "長崎外国語大学",
+        "en_US": null
+      }
+    },
+    "niu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "長崎国際大学",
+        "en_US": null
+      }
+    },
+    "n-junshin.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "長崎純心大学",
+        "en_US": null
+      }
+    },
+    "nias.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "長崎総合科学大学",
+        "en_US": null
+      }
+    },
+    "kyushu-ns.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "九州看護福祉大学",
+        "en_US": null
+      }
+    },
+    "klc.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "九州ルーテル学院大学",
+        "en_US": null
+      }
+    },
+    "kumagaku.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "熊本学園大学",
+        "en_US": null
+      }
+    },
+    "kumamoto-hsu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "熊本保健科学大学",
+        "en_US": null
+      }
+    },
+    "shokei-gakuen.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "尚絅大学",
+        "en_US": null
+      }
+    },
+    "sojo-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "崇城大学",
+        "en_US": null
+      }
+    },
+    "heisei-music.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "平成音楽大学",
+        "en_US": null
+      }
+    },
+    "nbu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "日本文理大学",
+        "en_US": null
+      }
+    },
+    "beppu-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "別府大学",
+        "en_US": null
+      }
+    },
+    "apu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "立命館アジア太平洋大学",
+        "en_US": null
+      }
+    },
+    "phoenix.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "九州保健福祉大学",
+        "en_US": null
+      }
+    },
+    "nankyudai.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "南九州大学",
+        "en_US": null
+      }
+    },
+    "mic.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "宮崎国際大学",
+        "en_US": null
+      }
+    },
+    "miyasankei-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "宮崎産業経営大学",
+        "en_US": null
+      }
+    },
+    "iuk.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "鹿児島国際大学",
+        "en_US": null
+      }
+    },
+    "k-junshin.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "鹿児島純心女子大学",
+        "en_US": null
+      }
+    },
+    "shigakukan.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "志學館大学",
+        "en_US": null
+      }
+    },
+    "daiichi-koudai.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "第一工業大学",
+        "en_US": null
+      }
+    },
+    "okinawa-u.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "沖縄大学",
+        "en_US": null
+      }
+    },
+    "oist.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "沖縄科学技術大学院大学",
+        "en_US": null
+      }
+    },
+    "ocjc.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "沖縄キリスト教学院大学",
+        "en_US": null
+      }
+    },
+    "okiu.ac.jp": {
+      "type": "private",
+      "category": "university",
+      "name": {
+        "ja_JP": "沖縄国際大学",
+        "en_US": null
+      }
+    }
+  }
+}

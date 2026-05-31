@@ -1,0 +1,469 @@
+{
+  "version": 1,
+  "schools": {
+    "hakodate-ct.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "函館工業高等専門学校",
+        "en_US": "National Institute of Technology, Hakodate College"
+      }
+    },
+    "kushiro-ct.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "釧路工業高等専門学校",
+        "en_US": "National Institute of Technology, Kushiro College"
+      }
+    },
+    "tamakomai-ct.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "苫小牧工業高等専門学校",
+        "en_US": "National Institute of Technology, Tomakomai College"
+      }
+    },
+    "asahikawa-nct.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "旭川工業高等専門学校",
+        "en_US": "National Institute of Technology, Asahikawa College"
+      }
+    },
+    "hachinohe-ct.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "八戸工業高等専門学校",
+        "en_US": "National Institute of Technology, Hachinohe College"
+      }
+    },
+    "ichinoseki.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "一関工業高等専門学校",
+        "en_US": "National Institute of Technology, Ichinoseki College"
+      }
+    },
+    "sendai-nct.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "仙台高等専門学校",
+        "en_US": "National Institute of Technology, Sendai College"
+      }
+    },
+    "akita-nct.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "秋田工業高等専門学校",
+        "en_US": "National Institute of Technology, Akita College"
+      }
+    },
+    "tsuruoka-nct.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "鶴岡工業高等専門学校",
+        "en_US": "National Institute of Technology, Tsuruoka College"
+      }
+    },
+    "fukushima-nct.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "福島工業高等専門学校",
+        "en_US": "National Institute of Technology, Fukushima College"
+      }
+    },
+    "ibaraki-ct.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "茨城工業高等専門学校",
+        "en_US": "National Institute of Technology, Ibaraki College"
+      }
+    },
+    "oyama-ct.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "小山工業高等専門学校",
+        "en_US": "National Institute of Technology, Oyama College"
+      }
+    },
+    "gunma-ct.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "群馬工業高等専門学校",
+        "en_US": "National Institute of Technology, Gunma College"
+      }
+    },
+    "kisarazu.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "木更津工業高等専門学校",
+        "en_US": "National Institute of Technology, Kisarazu College"
+      }
+    },
+    "tokyo-ct.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "東京工業高等専門学校",
+        "en_US": "National Institute of Technology, Tokyo College"
+      }
+    },
+    "nagaoka-ct.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "長岡工業高等専門学校",
+        "en_US": "National Institute of Technology, Nagaoka College"
+      }
+    },
+    "nagano-ct.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "長野工業高等専門学校",
+        "en_US": "National Institute of Technology, Nagano College"
+      }
+    },
+    "nc-toyama.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "富山高等専門学校",
+        "en_US": "National Institute of Technology, Toyama College"
+      }
+    },
+    "ishikawa-nct.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "石川工業高等専門学校",
+        "en_US": "National Institute of Technology, Ishikawa College"
+      }
+    },
+    "fukui-nct.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "福井工業高等専門学校",
+        "en_US": "National Institute of Technology, Fukui College"
+      }
+    },
+    "gifu-nct.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "岐阜工業高等専門学校",
+        "en_US": "National Institute of Technology, Gifu College"
+      }
+    },
+    "numazu-ct.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "沼津工業高等専門学校",
+        "en_US": "National Institute of Technology, Numazu College"
+      }
+    },
+    "toyota-ct.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "豊田工業高等専門学校",
+        "en_US": "National Institute of Technology, Toyota College"
+      }
+    },
+    "toba-cmt.ac.jp": {
+      "type": "national",
+      "category": "maritime",
+      "name": {
+        "ja_JP": "鳥羽商船高等専門学校",
+        "en_US": "National Institute of Technology, Toba College"
+      }
+    },
+    "suzuka-ct.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "鈴鹿工業高等専門学校",
+        "en_US": "National Institute of Technology, Suzuka College"
+      }
+    },
+    "maizuru-ct.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "舞鶴工業高等専門学校",
+        "en_US": "National Institute of Technology, Maizuru College"
+      }
+    },
+    "akashi.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "明石工業高等専門学校",
+        "en_US": "National Institute of Technology, Akashi College"
+      }
+    },
+    "nara-k.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "奈良工業高等専門学校",
+        "en_US": "National Institute of Technology, Nara College"
+      }
+    },
+    "wakayama-nct.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "和歌山工業高等専門学校",
+        "en_US": "National Institute of Technology, Wakayama College"
+      }
+    },
+    "yonago-k.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "米子工業高等専門学校",
+        "en_US": "National Institute of Technology, Yonago College"
+      }
+    },
+    "matsue-ct.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "松江工業高等専門学校",
+        "en_US": "National Institute of Technology, Matsue College"
+      }
+    },
+    "tsuyama-ct.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "津山工業高等専門学校",
+        "en_US": "National Institute of Technology, Tsuyama College"
+      }
+    },
+    "hiroshima-cmt.ac.jp": {
+      "type": "national",
+      "category": "maritime",
+      "name": {
+        "ja_JP": "広島商船高等専門学校",
+        "en_US": "National Institute of Technology, Hiroshima College"
+      }
+    },
+    "kure-nct.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "呉工業高等専門学校",
+        "en_US": "National Institute of Technology, Kure College"
+      }
+    },
+    "tokuyama.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "徳山工業高等専門学校",
+        "en_US": "National Institute of Technology, Tokuyama College"
+      }
+    },
+    "ube-k.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "宇部工業高等専門学校",
+        "en_US": "National Institute of Technology, Ube College"
+      }
+    },
+    "oshima-k.ac.jp": {
+      "type": "national",
+      "category": "maritime",
+      "name": {
+        "ja_JP": "大島商船高等専門学校",
+        "en_US": "National Institute of Technology, Oshima College"
+      }
+    },
+    "anan-nct.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "阿南工業高等専門学校",
+        "en_US": "National Institute of Technology, Anan College"
+      }
+    },
+    "kagawa-nct.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "香川高等専門学校",
+        "en_US": "National Institute of Technology, Kagawa College"
+      }
+    },
+    "niihama-nct.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "新居浜工業高等専門学校",
+        "en_US": "National Institute of Technology, Niihama College"
+      }
+    },
+    "yuge.ac.jp": {
+      "type": "national",
+      "category": "maritime",
+      "name": {
+        "ja_JP": "弓削商船高等専門学校",
+        "en_US": "National Institute of Technology, Yuge College"
+      }
+    },
+    "kochi-ct.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "高知工業高等専門学校",
+        "en_US": "National Institute of Technology, Kochi College"
+      }
+    },
+    "kurume-nct.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "久留米工業高等専門学校",
+        "en_US": "National Institute of Technology, Kurume College"
+      }
+    },
+    "ariake-nct.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "有明工業高等専門学校",
+        "en_US": "National Institute of Technology, Ariake College"
+      }
+    },
+    "kct.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "北九州工業高等専門学校",
+        "en_US": "National Institute of Technology, Kitakyushu College"
+      }
+    },
+    "sasebo.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "佐世保工業高等専門学校",
+        "en_US": "National Institute of Technology, Sasebo College"
+      }
+    },
+    "kumamoto-nct.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "熊本高等専門学校",
+        "en_US": "National Institute of Technology, Kumamoto College"
+      }
+    },
+    "oita-ct.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "大分工業高等専門学校",
+        "en_US": "National Institute of Technology, Oita College"
+      }
+    },
+    "miyakonojo-nct.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "都城工業高等専門学校",
+        "en_US": "National Institute of Technology, Miyakonojo College"
+      }
+    },
+    "kagoshima-ct.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "鹿児島工業高等専門学校",
+        "en_US": "National Institute of Technology, Kagoshima College"
+      }
+    },
+    "okinawa-ct.ac.jp": {
+      "type": "national",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "沖縄工業高等専門学校",
+        "en_US": "National Institute of Technology, Okinawa College"
+      }
+    },
+    "metro-cit.ac.jp": {
+      "type": "public",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "東京都立産業技術高等専門学校",
+        "en_US": "Tokyo Metropolitan College of Industrial Technology"
+      }
+    },
+    "ct.omu.ac.jp": {
+      "type": "public",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "大阪公立大学工業高等専門学校",
+        "en_US": "Osaka Metropolitan University College of Technology"
+      }
+    },
+    "kobe-kosen.ac.jp": {
+      "type": "public",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "神戸市立工業高等専門学校",
+        "en_US": "Kobe City College of Technology"
+      }
+    },
+    "salesio-sp.ac.jp": {
+      "type": "private",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "サレジオ工業高等専門学校",
+        "en_US": "Salesian Polytechnic"
+      }
+    },
+    "ktc.ac.jp": {
+      "type": "private",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "近畿大学工業高等専門学校",
+        "en_US": "Kindai University Technical College"
+      }
+    },
+    "ict-kanazawa.ac.jp": {
+      "type": "private",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "国際高等専門学校",
+        "en_US": "International College of Technology, Kanazawa"
+      }
+    },
+    "kamiyama.ac.jp": {
+      "type": "private",
+      "category": "engineering",
+      "name": {
+        "ja_JP": "神山まるごと高専",
+        "en_US": "Kamiyama Marugoto College of Design and Technology"
+      }
+    }
+  }
+}
