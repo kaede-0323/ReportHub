@@ -14,6 +14,7 @@ import (
 	_ "github.com/golang-migrate/migrate/v4/database/postgres"
 	_ "github.com/golang-migrate/migrate/v4/source/file"
 	"github.com/jackc/pgx/v5"
+	"github.com/joho/godotenv"
 
 	"report-share/internal/config"
 	"report-share/internal/database"
@@ -24,6 +25,7 @@ import (
 )
 
 func main() {
+	_ = godotenv.Load()
 	// 1. 設定読み込み
 	cfg, err := config.Load()
 	if err != nil {

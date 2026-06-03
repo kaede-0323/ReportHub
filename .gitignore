@@ -1,2 +1,12 @@
 .claude/
 backend/uploads/
+
+# env files
+backend/.env
+frontend/.env
+*.env
+
+# build artifacts
+frontend/.next/
+backend/server
+backend/app
